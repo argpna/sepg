@@ -10,6 +10,7 @@ bulk-loads them into PostgreSQL.
 
 - Docker
 - Python 3.11+ (only for local development)
+  - The interpreter needs zstd support on 3.14+, and python3-devel if pip has to compile dependencies.
 
 ---
 
